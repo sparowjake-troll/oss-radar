@@ -101,13 +101,13 @@ export default function App() {
 
       <div className="sticky top-0 z-30 border-b border-slate-200 bg-slate-50/90 backdrop-blur">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-3 px-4 py-3 sm:px-6">
-          <label className="relative min-w-0 flex-1">
+          <label className="relative min-w-0 flex-1 basis-full sm:basis-0">
             <Search className="pointer-events-none absolute left-3.5 top-1/2 size-5 -translate-y-1/2 text-slate-400" />
             <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search 2,400 repos: voice, rag, browser agent, ocr..." aria-label="Search repos"
               className="h-12 w-full rounded-full border border-slate-300 bg-white pl-11 pr-4 shadow-sm outline-none focus:border-sky-500 focus:ring-4 focus:ring-sky-100" />
           </label>
           <select value={sort} onChange={(e) => setSort(e.target.value as keyof typeof SORTS)} aria-label="Sort"
-            className="h-12 rounded-full border border-slate-300 bg-white px-4 text-sm shadow-sm">
+            className="h-12 flex-1 rounded-full border border-slate-300 bg-white px-4 text-sm shadow-sm sm:flex-none">
             {Object.entries(SORTS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
           </select>
           <button onClick={() => setFiltersOpen(true)} className="inline-flex h-12 items-center gap-2 rounded-full border border-slate-300 bg-white px-4 text-sm font-medium shadow-sm lg:hidden">
