@@ -8,7 +8,7 @@ export type Repo = {
 
 // repos.json is column-packed ({cols, rows}) to halve its size; rebuild objects here.
 export async function loadRepos(): Promise<Repo[]> {
-  const r = await fetch('/repos.json')
+  const r = await fetch('repos.json')  // relative: same build serves at / and at /oss-radar/
   if (!r.ok) throw new Error(`Could not load the data (${r.status})`)
   const { cols, rows } = (await r.json()) as { cols: string[]; rows: unknown[][] }
   return rows.map((row) => Object.fromEntries(cols.map((c, i) => [c, row[i]])) as Repo)

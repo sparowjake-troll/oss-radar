@@ -82,7 +82,7 @@ export default function App() {
     <div className="min-h-screen">
       <header className="border-b border-slate-200 bg-white">
         <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:px-6">
-          <img src="/favicon.svg" alt="" className="size-8" />
+          <img src="favicon.svg" alt="" className="size-8" />
           <span className="font-semibold tracking-tight">OSS Radar</span>
           <a href="https://github.com/sparowjake-troll/oss-radar" target="_blank" rel="noopener" className="ml-auto inline-flex min-h-11 items-center gap-2 rounded-full px-3 text-sm font-medium text-slate-700 hover:bg-slate-100"><Code2 className="size-4" />Source</a>
         </div>
